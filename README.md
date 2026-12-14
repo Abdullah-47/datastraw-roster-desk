@@ -2,6 +2,8 @@
 
 Roster Desk is a monthly staffing planner built for the Datastraw assessment. It generates a roster, calculates coverage against each client’s operating rules, and lets a manager change one date without rebuilding the month.
 
+[Open the public Roster Desk demo](https://datastraw-roster-desk.coycondor3.chatgpt.site)
+
 ## Run locally
 
 Open `dist/index.html`, or run the local HTTP server with Node.js 20 or later.
