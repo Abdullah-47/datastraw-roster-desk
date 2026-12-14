@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Plan monthly staffing and verify brand coverage with Roster Desk.">
+  <meta name="theme-color" content="#151528">
+  <title>Roster Desk · Workforce Planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="engine.js"></script>
+  <script defer src="sample.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="records.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div>Roster Desk<small>Operations workspace</small></div></div>
+      <p class="nav-label">Planning</p>
+      <nav aria-label="Workspace">
+        <button data-page="roster"><span aria-hidden="true">▦</span> Monthly roster</button>
+        <button data-page="issues"><span aria-hidden="true">◇</span> Coverage issues <b id="nav-issues"></b></button>
+        <button data-page="directory"><span aria-hidden="true">⊞</span> Directory</button>
+        <button data-page="availability"><span aria-hidden="true">◷</span> Availability</button>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="color-dot"></span><div><strong>Sample workspace</strong><small>Edits stay in this browser</small></div>
+      </div>
+    </aside>
+    <main id="workspace"></main>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
